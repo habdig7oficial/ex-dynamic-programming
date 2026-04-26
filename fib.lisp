@@ -26,3 +26,8 @@
 
 (format t "Value is = ~a~%" (fib 10))
 (print *table*)
+
+(format t "----------------~%" (fib 10))
+
+(format t "Value is = ~a~%" (fib 20))
+(print *table*)
